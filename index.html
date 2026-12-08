@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Интерактивный тренажёр «БЛОК 4»: времена, multiple choice, поиск ошибки, лексика, B4–B8, перефраз, лишнее слово и словообразование. Проверка, разбор ошибок и сохранение прогресса.">
+  <meta name="theme-color" content="#f5f7fc">
+  <title>БЛОК 4 · тренировочные задания</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header class="hero">
+      <h1>🧩 БЛОК 4 <span>тренажёр</span></h1>
+      <p class="subhead">Раскрой скобки, выбери вариант, найди ошибку или лишнее слово. В конце — проверка, разбор ошибок и сохранение прогресса.</p>
+    </header>
+
+    <details class="cheatsheet">
+      <summary>📘 Памятка по блоку</summary>
+      <div class="cheat-grid">
+        <article class="cheat-card">
+          <h3>Времена</h3>
+          <ul>
+            <li><b>Past Simple</b> — законченное действие в прошлом: <i>arrived, heard, started</i>.</li>
+            <li><b>Past Continuous</b> — процесс в прошлом: <i>was waiting, were boarding</i>.</li>
+            <li><b>Past Perfect</b> — действие до другого прошлого: <i>had taken, had already found</i>.</li>
+            <li><b>Present Perfect</b> — результат к настоящему: <i>have just seen, has worked</i>.</li>
+            <li><b>Present Perfect Continuous</b> — процесс до настоящего: <i>have been learning</i>.</li>
+          </ul>
+        </article>
+        <article class="cheat-card">
+          <h3>Сравнение и относительные слова</h3>
+          <p><b>than</b> → сравнительная степень; <b>of all / in the world</b> → превосходная; <b>much / far / a lot</b> + сравнительная. Возвратные: <i>myself, yourself, himself, herself, itself, ourselves, themselves</i>.</p>
+          <p style="margin-top:6px">Relative: <b>who / whom</b> — люди, <b>which / that</b> — предметы, <b>whose</b> — принадлежность, <b>where</b> — место, <b>why</b> — причина.</p>
+        </article>
+        <article class="cheat-card">
+          <h3>Перефраз и лишнее слово</h3>
+          <p><b>People say that…</b> → <i>is said to…</i>; <b>They believe that…</b> → <i>is believed to…</i>; <b>The last time she saw… was…</b> → <i>hasn’t seen… since…</i>.</p>
+          <p style="margin-top:6px">Лишнее слово: прочитай строку вместе с соседними, убери слово — предложение должно стать грамматически верным.</p>
+        </article>
+      </div>
+    </details>
+
+    <div class="toolbar" role="region" aria-label="Управление тренажёром">
+      <div class="toolbar-info">
+        <span class="progress-pill" id="overallProgress">Заполнено: 0 / 0</span>
+        <span class="score-pill" id="overallScore">Результат: —</span>
+      </div>
+      <div class="toolbar-actions">
+        <button class="btn-check" id="checkAll" type="button">✅ Проверить всё</button>
+        <button class="btn-reset" id="resetAll" type="button">↻ Сбросить</button>
+      </div>
+    </div>
+
+    <nav class="section-nav" id="sectionNav" aria-label="Разделы тренажёра"></nav>
+
+    <main class="block" id="sections"></main>
+
+    <div class="result-bar" id="resultBar" aria-live="polite">
+      <span id="scoreDisplay">Проверьте ответы</span>
+      <span class="save-state" id="saveState"><span class="dot"></span>Автосохранение включено</span>
+    </div>
+
+    <footer>
+      Тренажёр «БЛОК 4» · <a href="https://github.com/kuchurtep-cpu/block4-trainer">исходный код на GitHub</a>
+    </footer>
+  </div>
+
+  <noscript>
+    <p class="noscript">Для работы тренажёра включите JavaScript.</p>
+  </noscript>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
