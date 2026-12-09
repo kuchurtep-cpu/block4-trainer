@@ -2074,7 +2074,7 @@ renderScore();
       {
         type: "text",
         text: "I {} (just / see) a shooting star, but I didn't have time to make a wish.",
-        answers: ["have just seen"]
+        answers: ["had just seen"]
       },
       {
         type: "text",
@@ -2249,7 +2249,7 @@ renderScore();
         type: "radio",
         html: `<b>Leo:</b> “Leo must be kidding!” <span class="muted">Выбери подходящую ответную реплику.</span>`,
         options: ["Willingly!", "Yes, he is.", "Looks like that.", "Same here."],
-        answers: ["Yes, he is."]
+        answers: ["Looks like that."]
       },
       {
         type: "radio",
